@@ -1,3 +1,13 @@
+TAPISH GRAVITY LAB / ТӘПІШТІҢ АЙ ЗЕРТХАНАСЫ   ·   OTYRAR TECH
+19 December 2026 | Children in STEM
+
+New interactive gravity experiment, code, bilingual interface and 15 additional
+Kazakh narration clips, created with substantial OpenAI ChatGPT assistance.
+The 3D robot rig, font files, music and selected effects come from the earlier
+five-episode prototype credited below. The fallback views are renders of
+the same 3D models. New voices use the same ISSAI KazakhTTS-based Piper
+voice and pitch, tempo and loudness processing described below.
+
 TAPISH / ТӘПІШ   ·   OTYRAR TECH   ·   18 December 2026
 Season 1 | Pre-event prototype
 

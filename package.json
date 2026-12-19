@@ -1,9 +1,10 @@
 {
-  "name": "tapish-stem-prototype",
-  "version": "1.0.0",
+  "name": "tapish-stem",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "test": "node --test lab/physics.test.mjs"
   },
   "dependencies": {
     "three": "0.173.0"
